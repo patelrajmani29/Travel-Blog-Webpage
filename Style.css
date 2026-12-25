@@ -1,0 +1,232 @@
+*{
+    margin:0;
+    box-sizing: border-box;
+    padding: 0;
+    background-color: #152316;
+    font-family:sans-seri helvetica ;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+.navbar{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+   
+}
+
+.tra{
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
+
+.triplet{
+    height:50px;
+    width:100vh;
+    display: flex;
+    /* background-color: rgb(149, 208, 189); */
+    justify-content: space-evenly;
+    align-items: center;
+    color:white;
+    font-size: 15px;
+}
+
+.button{
+    height:34px;
+    width: 130px;
+    border-radius: 4px;
+    color: white;
+    border: 2px solid white;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    
+}
+
+.middle{
+   display: flex;
+   justify-content: center;
+   flex-direction:column;
+   align-items: center;
+   color: white;
+   margin:70px;
+}
+
+.first{
+    font-size: 17px;
+    padding: 20px;
+}
+
+.second{
+    font-size: 35px;
+}
+
+.third{
+    font-size: 35px;
+}
+
+.container{
+    width: 100%;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+.pic1 {
+    height: 600px;
+    width: 600px;
+    margin: 30px;
+
+    background-image: url("a.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Text overlay */
+.pic1-image-text {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+
+    color: white;
+    z-index: 2;
+    background-color: transparent;
+}
+
+/* Small heading */
+.s1 {
+    font-size: 12px;
+    /* letter-spacing: 2px; */
+    margin-bottom: 12px;
+    background-color: transparent;
+}
+
+/* Main heading */
+.pic1-image-text h2 {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0;
+    background-color: transparent;
+}
+.pic2{
+    height: 600px;
+    width: 600px;
+    border-radius: 10px;
+    margin: 30px;
+    background-image: url("b.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position:relative;
+}
+
+/* Text overlay */
+.pic2-image-text {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+
+    color: white;
+    z-index: 2;
+    background-color: transparent;
+}
+
+/* Small heading */
+.s2 {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    background-color: transparent;
+}
+
+/* Main heading */
+.pic2-image-text h2 {
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0;
+    background-color: transparent;
+}
+
+.pic3{
+    height: 600px;
+    width: 600px;
+    border-radius: 10px;
+    margin: 30px;
+    background-image: url("c.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position:relative;
+    color:white;
+}
+
+.pic3-image-text{
+    background-color: transparent;
+    position: absolute;
+    top:20px;
+    right: 20px;
+    left: 20px;
+    
+}
+
+.s3{
+    background-color: transparent;
+    margin-bottom: 12px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.pic3-image-text h2{
+    background-color: transparent;
+    right: 20px;
+    z-index: 2;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.pic4{
+    height: 600px;
+    width: 600px;
+    border-radius: 10px;
+    margin: 30px;
+    /* border:2px solid gold; */
+    background-image: url("d.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    position:relative;
+    color:white;
+}
+
+.pic4-image-text{
+    position:absolute;
+    top:20px;
+    right:20px;
+    left:20px;
+    background-color: transparent;
+
+}
+
+.s4{
+    background-color: transparent;
+    margin-bottom: 12px;
+
+}
+
+.pic4-image-text h2{
+    background-color: transparent;
+    font-size: 28px;
+    line-height:1.2;
+    font-weight: 500;
+}
